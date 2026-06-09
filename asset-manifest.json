@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/6Be-commerce_console/static/css/main.4289a7c4.chunk.css",
+    "main.js": "/6Be-commerce_console/static/js/main.a16dbafe.chunk.js",
+    "main.js.map": "/6Be-commerce_console/static/js/main.a16dbafe.chunk.js.map",
+    "runtime~main.js": "/6Be-commerce_console/static/js/runtime~main.d2beda5c.js",
+    "runtime~main.js.map": "/6Be-commerce_console/static/js/runtime~main.d2beda5c.js.map",
+    "static/css/2.7f1403ef.chunk.css": "/6Be-commerce_console/static/css/2.7f1403ef.chunk.css",
+    "static/js/2.6d86adc0.chunk.js": "/6Be-commerce_console/static/js/2.6d86adc0.chunk.js",
+    "static/js/2.6d86adc0.chunk.js.map": "/6Be-commerce_console/static/js/2.6d86adc0.chunk.js.map",
+    "index.html": "/6Be-commerce_console/index.html",
+    "precache-manifest.cea289607b0482e48cb1fe5565c3e8d5.js": "/6Be-commerce_console/precache-manifest.cea289607b0482e48cb1fe5565c3e8d5.js",
+    "service-worker.js": "/6Be-commerce_console/service-worker.js",
+    "static/css/2.7f1403ef.chunk.css.map": "/6Be-commerce_console/static/css/2.7f1403ef.chunk.css.map",
+    "static/css/main.4289a7c4.chunk.css.map": "/6Be-commerce_console/static/css/main.4289a7c4.chunk.css.map",
+    "static/media/logo.svg": "/6Be-commerce_console/static/media/logo.9f7e506d.svg"
+  }
+}
